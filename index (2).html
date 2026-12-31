@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruang Jawaban UAS BKPI III</title>
+<meta name="claude:search" content="Halaman arsip lembar jawaban UAS Psikologi Konseling kelas BKPI III. Daftar nama pengumpul dengan tombol lihat dan unduh berkas. Tema hitam putih abu-abu bergaya kaca cair.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#d9d9dc;--ink:#0c0c0d;--mute:#4d4d52;--glass:rgba(255,255,255,.46);--edge:rgba(255,255,255,.9);--orb1:#2b2b2f;--orb2:#fff;--btn:#0c0c0d;--btnink:#fff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101012;--ink:#f4f4f5;--mute:#b4b4ba;--glass:rgba(255,255,255,.07);--edge:rgba(255,255,255,.24);--orb1:#8a8a92;--orb2:#3a3a40;--btn:#f4f4f5;--btnink:#0c0c0d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101012;--ink:#f4f4f5;--mute:#b4b4ba;--glass:rgba(255,255,255,.07);--edge:rgba(255,255,255,.24);--orb1:#8a8a92;--orb2:#3a3a40;--btn:#f4f4f5;--btnink:#0c0c0d;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;min-height:100vh}
+.orb{position:fixed;border-radius:50%;z-index:-1;filter:blur(18px)}
+.a{width:340px;height:340px;top:-90px;right:-110px;background:radial-gradient(circle at 35% 35%,var(--orb2),var(--orb1))}
+.b{width:300px;height:300px;bottom:-60px;left:-120px;background:radial-gradient(circle at 60% 30%,var(--orb1),transparent 72%)}
+.c{width:220px;height:220px;top:45%;right:8%;background:radial-gradient(circle,var(--orb2),transparent 70%)}
+main{max-width:620px;margin:auto;padding:28px 16px 48px}
+.g{background:var(--glass);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);border:1px solid var(--edge);box-shadow:inset 0 1px 1px var(--edge),0 14px 34px rgba(0,0,0,.13)}
+header{border-radius:34px;padding:28px 24px;margin-bottom:14px}
+h1{font:400 clamp(2.5rem,11vw,3.8rem)/1 "Instrument Serif",Georgia,serif;margin-bottom:12px}
+p{color:var(--mute)}
+.n{margin-top:18px;font-weight:600;color:var(--ink)}
+input{width:100%;font:inherit;color:var(--ink);padding:13px 20px;border-radius:99px;margin-bottom:14px}
+input::placeholder{color:var(--mute)}
+details{border-radius:22px;margin-bottom:10px}
+summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;padding:14px 16px}
+summary::-webkit-details-marker{display:none}
+.no{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--edge);background:var(--glass);font-weight:600}
+.nm{flex:1;min-width:0;font-weight:600;text-transform:capitalize}
+.nm small{display:block;font-weight:400;color:var(--mute);text-transform:none}
+.pl{font-size:22px;color:var(--mute);transition:transform .2s}
+[open] .pl{transform:rotate(45deg)}
+.body{padding:0 16px 16px}
+.file{overflow-wrap:anywhere;margin-bottom:12px}
+.act{display:flex;gap:10px}
+.act a{flex:1;text-align:center;padding:11px;border-radius:99px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
+.act a.p{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+.hint{font-size:13px;margin-top:10px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+</style>
+</head>
+<body>
+<i class="orb a"></i><i class="orb b"></i><i class="orb c"></i>
+<main>
+<header class="g">
+<h1>Ruang Jawaban UAS</h1>
+<p>Arsip lembar jawaban UAS Psikologi Konseling mahasiswa BKPI III. Tekan nama untuk melihat atau mengunduh berkas jawabannya.</p>
+<p class="n">21 mahasiswa sudah mengumpulkan, per 31 Desember 2026</p>
+</header>
+<input class="g" id="q" type="search" placeholder="Cari nama" aria-label="Cari nama">
+<div id="list"></div>
+<p id="kosong" hidden>Nama tidak ditemukan. Coba ketik sebagian nama saja.</p>
+</main>
+<script>
+const FOLDER="https://drive.google.com/drive/folders/1s4T5XGrIutEt-h3GxxVpgqV83V64MWIscRq-LHTibhz5rtitSVb2HDX6Qx5amiGVvyzy0hoZ";
+const D=[[1, "Kailla maysila ash-shafy", "29/12, 01:48", "1UoFThuOaxMioKg_iDMbLIrRQ87WZr3zT"], [2, "Syarip Hidayat", "29/12, 01:50", ""], [3, "Muhammad Abdul Aziz", "29/12, 01:50", "1lp1Yl00qMMyVw3Z8yhZkdAT5KZ2JByug"], [4, "Cahya Halimah Assa Adiyah", "29/12, 10:02", "17x7WzlaNwZUoX7TMfm6UAvT4k-SZ6LFV"], [5, "Rika Oktavia", "29/12, 10:32", "1e3US78yWWCttIZbOfmoaYDnPhcDkwxmd"], [6, "Ernawati", "29/12, 10:34", "1krDJhpHT16tI6tii4SpIC8qyKNbpd-TW"], [7, "Siti Hadijah", "29/12, 10:36", "11FOHfJnIJzqhOlduZ55g6i4mO_wpY_32"], [8, "Reni Angraeni", "29/12, 10:36", ""], [9, "Hilya", "29/12, 10:37", ""], [10, "Wifda Zi'lul Umami", "29/12, 12:06", ""], [11, "Ratu Nurlaila", "29/12, 12:11", "1Wp9NIu8CFxb0Uk3lhSHfomo_caGkyYEo"], [12, "Amelia Afrizianti Putri", "29/12, 12:52", ""], [13, "Fuji Desmiyeti", "29/12, 15:05", "1RmyQwcEIvKuK2DedWxxyTElF9XV0WJC1"], [14, "Nuraliza Fathiya Rahman", "29/12, 16:10", ""], [15, "Siti Ulfah", "29/12, 17:10", "19SkiL7tDqZZEoI61LYM4EjH-KP1m6rIk"], [16, "Azqiya Aurellia", "29/12, 22:04", ""], [17, "Muhammad Rasyid Ridho", "31/12, 13:40", "1AZgZ4Lkj5Xxf_inPwrH4TtomvVSBNJXz"], [18, "Anis Munzaji", "31/12, 13:44", "1CijrcWY5-p7ahafYJYMxSlyqyqg8Evh0"], [19, "Esa Lailatul Fitria Rahman", "31/12, 13:40", "1LVT1WjrUK7H2v_YQ_MQiKTujR5C0KlYr"], [20, "Daaniyah", "31/12, 13:41", ""], [21, "Ahmad Muzaki", "31/12, 13:57", ""]];
+const norm=s=>s.toLowerCase().replace(/\s+/g," ").trim();
+const link=(h,t,c)=>`<a class="${c}" href="${h}" target="_blank" rel="noopener">${t}</a>`;
+document.getElementById("list").innerHTML=D.map(([no,n,w,id])=>{
+const act=id?link("https://drive.google.com/file/d/"+id+"/view","Lihat","p")+link("https://drive.google.com/uc?export=download&id="+id,"Unduh",""):link(FOLDER,"Buka folder Drive","p");
+return `<details class="g" name="r"><summary><span class="no">${no}</span><span class="nm">${n}<small>Dikirim ${w}</small></span><span class="pl" aria-hidden="true">+</span></summary><div class="body"><p class="file">Lembar jawaban ${n}</p><div class="act">${act}</div>${id?"":'<p class="hint">Tautan langsung berkas ini belum dipasang.</p>'}</div></details>`}).join("");
+document.getElementById("q").oninput=e=>{let v=0;document.querySelectorAll("details").forEach(d=>{d.hidden=!norm(d.querySelector(".nm").textContent).includes(norm(e.target.value));if(!d.hidden)v++});document.getElementById("kosong").hidden=v>0};
+</script>
+</body>
+</html>
